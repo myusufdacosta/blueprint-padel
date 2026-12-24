@@ -5,7 +5,6 @@
     { "source": "/private", "destination": "/private.html" },
     { "source": "/junior", "destination": "/junior.html" },
     { "source": "/method", "destination": "/method.html" },
-    { "source": "/visit", "destination": "/visit.html" },
-    { "source": "/coaches", "destination": "/coaches.html" }
+    { "source": "/visit", "destination": "/visit.html" }
   ]
 }
