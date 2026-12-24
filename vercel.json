@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/pricing", "destination": "/pricing.html" },
+    { "source": "/academy", "destination": "/academy.html" },
+    { "source": "/private", "destination": "/private.html" },
+    { "source": "/junior", "destination": "/junior.html" },
+    { "source": "/method", "destination": "/method.html" },
+    { "source": "/visit", "destination": "/visit.html" },
+    { "source": "/coaches", "destination": "/coaches.html" }
+  ]
+}
